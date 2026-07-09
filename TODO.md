@@ -1,0 +1,4 @@
+- [ ] Implement Vite proxy for /api -> backend to fix sign in / create account buttons
+- [ ] (Optional) Add backend reachability message on login/register if /api/health fails
+- [ ] Run backend + frontend and verify login/register network requests
+- [ ] Confirm token saved to localStorage and protected pages render
